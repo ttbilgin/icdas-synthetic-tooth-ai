@@ -21,7 +21,7 @@ pip install -r requirements.txt          # Python 3.10
 bash run_all.sh
 ```
 ## Model training
-The notebooks were run on Google Colab (NVIDIA L4 GPU) with PyTorch, torchvision and `grad-cam`. Set the variable `adres` to the folder containing `icdas0` ... `icdas6`.
+The notebooks were run on Google Colab (NVIDIA L4 GPU) with Python 3.13, PyTorch 2.14.1, torchvision 0.29.1, OpenCV 4.14.0, NumPy 2.4.6, scikit-learn 1.6.1 and `grad-cam` (pytorch-grad-cam) 1.5.7. Set the variable `adres` to the folder containing `icdas0` ... `icdas6`.
 Settings: 224x224 input, ImageNet normalization, offline augmentation of training images only (horizontal flip, 15 degree rotation, contrast/brightness, Gaussian blur), Adam (lr 1e-4, weight decay 1e-4), batch size 8, 20 epochs, selection by minimum validation loss, seed 42, deterministic cuDNN.
 
 ## License
