@@ -1,1 +1,1 @@
-Download the dataset from Zenodo (https://doi.org/<ZENODO_DOI>) and extract it here so that `data/images/icdas0..6/` and `data/tables/*.csv` exist.
+Download the dataset from Zenodo (https://doi.org/10.5281/zenodo.24646179). Extract `images.zip` here so that `data/images/icdas0..6/` exists, and place the five CSV files (`images.csv`, `participants.csv`, `responses_long.csv`, `prompts.csv`, `data_dictionary.csv`) in `data/tables/`.
