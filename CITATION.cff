@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Deep learning and human readers for ICDAS 0-6 classification of AI-generated tooth images: a proof-of-concept study"
+authors:
+  - family-names: "Özgöçmen Tula"
+    given-names: "Esra"
+    orcid: "https://orcid.org/0000-0002-8136-082X"
+    affiliation: "Bursa Uludağ University, Faculty of Dentistry, Department of Pedodontics, Bursa, Türkiye"
+  - family-names: "Çelik"
+    given-names: "Zeynep Ceren"
+    orcid: "https://orcid.org/0000-0002-6900-2632"
+    affiliation: "Bursa Uludağ University, Faculty of Dentistry, Department of Restorative Dentistry, Bursa, Türkiye"
+  - family-names: "Çalışkan"
+    given-names: "Halil Hüseyin"
+    affiliation: "Bursa Technical University, Faculty of Engineering and Natural Sciences, Department of Computer Engineering, Bursa, Türkiye"
+  - family-names: "Bilgin"
+    given-names: "Turgay Tugay"
+    orcid: "https://orcid.org/0000-0002-9245-5728"
+    affiliation: "Bursa Technical University, Faculty of Engineering and Natural Sciences, Department of Computer Engineering, Bursa, Türkiye"
+license: MIT
+repository-code: "https://github.com/<GITHUB_USER>/icdas-synthetic-tooth-ai"
+version: "1.0.0"
+date-released: "2026-11-11"

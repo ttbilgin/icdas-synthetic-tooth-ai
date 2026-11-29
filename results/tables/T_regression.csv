@@ -1,0 +1,11 @@
+model,term,OR,OR_low,OR_high,p
+GEE vs model,Intercept,4.08,2.6345,6.3186,0.0
+GEE vs model,"C(rater, Treatment('model'))[T.general_dentist]",0.5178,0.3228,0.8307,0.0064
+GEE vs model,"C(rater, Treatment('model'))[T.specialist]",0.6054,0.3736,0.9809,0.0415
+GEE vs model,"C(rater, Treatment('model'))[T.student]",0.4088,0.2561,0.6526,0.0002
+GEE humans vs specialist,Intercept,2.4699,1.8721,3.2588,0.0
+GEE humans vs specialist,"C(rater, Treatment('specialist'))[T.general_dentist]",0.8554,0.6897,1.0609,0.155
+GEE humans vs specialist,"C(rater, Treatment('specialist'))[T.student]",0.6753,0.5422,0.8411,0.0005
+"GLMM (VB), random item + reader",Intercept,4.0056,3.5612,4.5053,
+"GLMM (VB), random item + reader","C(rater, Treatment('specialist'))[T.general_dentist]",0.8006,0.653,0.9816,
+"GLMM (VB), random item + reader","C(rater, Treatment('specialist'))[T.student]",0.5596,0.4588,0.6825,
