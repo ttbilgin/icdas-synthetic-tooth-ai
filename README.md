@@ -1,6 +1,6 @@
-# Deep learning and human readers for ICDAS 0-6 classification of AI-generated tooth images: a proof-of-concept study
+# Comparison of deep learning and human readers for ICDAS 0-6 classification of AI-generated tooth images: a proof-of-concept study
 
-Code for the article (submitted to *Clinical Oral Investigations*). Data and model weights: Zenodo, https://doi.org/<ZENODO_DOI>
+Code for the article (submitted to *Clinical Oral Investigations*). Data and model weights: Zenodo, https://doi.org/10.5281/zenodo.24646179
 
 ## Study in brief
 162 ChatGPT-generated tooth images (ICDAS 0-6) were classified by a DenseNet121 classifier with channel attention and by 15 dental readers (5 specialists, 5 general dentists, 5 final-year students) on 127 evaluation images. The model was evaluated with stratified 5-fold cross-validation (out-of-fold predictions) and on a 50/15/35 hold-out split.
